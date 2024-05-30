@@ -17,7 +17,6 @@ Se tudo deu certo, agora podemos testar algumas coisas.
 sudo -u postgres psql postgres # connect to Postgres
 \password postgres # change password postgres user
 \q # quite from Postgres shell
-
 ```
 
 Acesse a interface que você acabou de instalar. Pode ser que você instalou o PgAdmin da web, então acesse http://127.0.0.1/pgadmin4. Insira suas informações de login (note que a senha que você vai por, será aquela que você inseriu na instalação, e não a setada no passo anterior). Você vai perceber que não há nenhum banco de dados dentro do ser servidor (que é o localhost). Então clique em "Add new Server" e siga os passos a seguir: 
