@@ -67,11 +67,10 @@ O Schema do Prisma é onde vamos criar o banco de dados. Não vou me aprofundar 
 * `emal String` @unique  (cria um campo email no banco do tipo String obrigatório e único);
 * `foto Bytes?` (cria um campo foto do tipo byte, mas o "?" indica que não é obrigatório);
 * `despesas Despesa[]` (indica que a tabela Usuario tem muitas despesas);
-* ```
-usuario Usuario @relation(fields: [idUsuario], references: [id])
-idUsuario Int 
-``` 
-Indica que a tabela Despesa tem como chave estrangeira o id da tabela Usuario.
+* `usuario Usuario @relation(fields: [idUsuario], references: [id]) \n idUsuario Int` (Indica que a tabela Despesa tem como chave estrangeira o id da tabela Usuario.)
+
+
+
 
 E agora que o seu Schema foi criado, vamos colocar ele no banco de dados:
 
